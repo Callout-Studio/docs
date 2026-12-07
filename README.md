@@ -19,7 +19,7 @@ To rebuild by hand, open **Actions → Build and deploy → Run workflow**. Leav
 
 | File | What it does |
 | --- | --- |
-| [`quartz.ts`](quartz.ts) | The site's texts and links: the home page's top, the share picture's text, the links beside each page and in the footer. |
+| [`quartz.ts`](quartz.ts) | The site's texts and links: the home page's top, the share picture's text, the links beside each page, and the full graph's title. |
 | [`site.json`](site.json) | Which folder to publish, which pictures to copy, where each docs site lives, the old addresses of renamed pages (`redirects`), which stay as redirects, and the site's own Quartz settings (`quartz`: its name, address and graph size). |
 | [`theme/`](theme) | The pictures only this site shows: one banner per page in `theme/banners/` (a page has a band at its top if its picture is there), and the home page's picture. They go over docs-theme's `theme/`. |
 | [`source-commit.txt`](source-commit.txt) | The plugin commit the site is built from. |
