@@ -19,13 +19,6 @@ const site = await createSite({
     siteName: "the user guide",
     surprise: "https://www.youtube.com/watch?v=xMHJGd3wwZk",
   },
-  rail: {
-    title: "The plugin",
-    links: [
-      { text: "Release notes", href: `https://github.com/${repository}/releases`, icon: "tag" },
-      { text: "Star on GitHub", href: `https://github.com/${repository}`, icon: "star" },
-    ],
-  },
   hero: {
     eyebrow: "Callout Studio user guide",
     title: "Your callouts.",
